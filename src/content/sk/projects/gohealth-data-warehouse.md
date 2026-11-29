@@ -4,7 +4,7 @@ slug: data-warehouse
 summary: Vytváral som pipeline v Airflow, ktoré plnili viacvrstvový dátový sklad v SQL Serveri, vrátane automatického sťahovania reportov z partnerských portálov poisťovní, ktoré nemali API. Napísal som aj spoločné pomocné funkcie, ktoré prevzali kolegovia z tímu.
 company: GoHealth
 role: Dátový inžinier
-period: 2019–2021
+period: 2019–2020
 order: 5
 tags: [Python, Airflow, SQL Server, AWS S3, Jenkins]
 ---

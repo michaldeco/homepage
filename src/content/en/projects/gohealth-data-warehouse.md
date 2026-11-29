@@ -4,7 +4,7 @@ slug: data-warehouse
 summary: Built Airflow pipelines that fed a layered SQL Server data warehouse, including automated report downloads from insurance carriers' partner portals that had no API, and wrote shared helpers my teammates adopted.
 company: GoHealth
 role: Data Engineer
-period: 2019–2021
+period: 2019–2020
 order: 5
 tags: [Python, Airflow, SQL Server, AWS S3, Jenkins]
 ---
