@@ -17,4 +17,4 @@ Z vlastnej iniciatívy som túto prácu presunul do Pythonu v dvoch krokoch. Naj
 
 Vstupy prichádzali z rôznych zdrojov počas celého dňa, od skorých ranných dát a ich opravených verzií až po poludňajšiu predpoveď počasia. Výsledkom bola sada malých skriptov v Pythone, ktoré každý vstup spracovali bez manuálnych krokov, bežali rýchlejšie ako VBA makrá, do logov zapisovali, čo robili, a dali sa oveľa ľahšie čítať aj meniť.
 
-Okrem denného procesu tím pripravoval pre vedúceho oddelenia mesačné a štvrťročné reporty v Exceli, ktoré vyúsťovali do peňazí: finančného výsledku nákupu elektriny. Kde sa tie isté hodnoty ručne kopírovali na viacero miest, ponechal som jediné miesto na ich zadanie a kópie som nahradil vzorcami a vyhľadávacími funkciami. Ručných krokov tak bolo menej a menej vecí sa mohlo pokaziť.
+Okrem denného procesu tím pripravoval pre vedúceho oddelenia mesačné a štvrťročné reporty v Exceli o finančnom výsledku nákupu elektriny. Kde sa tie isté hodnoty ručne kopírovali na viacero miest, ponechal som jediné miesto na ich zadanie a kópie som nahradil vzorcami a vyhľadávacími funkciami. Ručných krokov tak bolo menej a menej vecí sa mohlo pokaziť.
