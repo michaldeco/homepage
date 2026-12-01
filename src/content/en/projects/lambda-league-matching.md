@@ -13,7 +13,7 @@ Lambda League is a recruiting startup founded by my former manager from GoHealth
 
 The goal was to find, for a given role at a given company, the candidates who fit best and might be willing to join. Each candidate's score combined several sub-scores, from machine-learning models to various compatibility metrics. The sub-scores had different scales, so a normalization layer put them on a common one. In Portal, the startup's app for scoring candidates and selecting whom to contact, the recruiter chose which sub-scores to use for each role and with what weights.
 
-I trained two of these sub-scores, both LightGBM classifiers. They started as proofs of concept and ran in production for almost a year:
+I trained two of these sub-scores, both LightGBM classifiers, on hundreds of thousands of career histories. They started as proofs of concept and ran in production for almost a year:
 
 - **Role fit:** how well a role matches a candidate's career so far, learned from real career histories.
 - **Job change likelihood:** how likely a candidate is to move on soon, modeled as a survival problem over time in the current position. Since the recruiter needed to know whom to contact first, we evaluated it by ranking quality, with AUC and lift.

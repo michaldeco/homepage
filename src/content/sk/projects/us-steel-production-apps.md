@@ -11,7 +11,7 @@ tags: [Python, PyTorch, Linear programming, Django, Redis]
 
 Moja pozícia bola dátový vedec, ale náš približne dvanásťčlenný tím fungoval ako *full-stack* produktový tím: dátoví vedci aj vyvíjali a prevádzkovali produkčný softvér a ja som často viac programoval ako modeloval.
 
-Približne pätinu každej tavby ocele tvorí šrot. Oceliareň používala desiatky druhov šrotu s rôznym obsahom stopových prvkov, ako sú síra, cín a chróm, s rôznou cenou aj dostupnosťou, pričom každá akosť ocele stanovuje pre tieto prvky horné limity. Výber skladby šrotu preto znamená hľadať rovnováhu medzi nákladmi a rizikom, že tavba akosť nesplní.
+Približne pätinu každej tavby ocele tvorí šrot. Oceliareň používala desiatky druhov šrotu s rôznym obsahom stopových prvkov, ako sú síra, cín a chróm, s rôznou cenou aj dostupnosťou, pričom každá akosť ocele stanovuje pre tieto prvky horné limity. Šrot siahal od čistej kvalitnej ocele, niekedy zámerne legovanej cínom alebo chrómom, až po šrot zo zberných surovín zlisovaný spolu s káblami a inými dielmi. Tavba nad limitmi svojej akosti stojí čas aj peniaze: pri síre ďalšie spracovanie, pri ostatných prvkoch preradenie ocele do inej akosti, čo znamená novú vsádzku a zmenu plánu, alebo jej riedenie v ďalších tavbách. Výber skladby šrotu preto znamená hľadať rovnováhu medzi nákladmi a rizikom, že tavba akosť nesplní.
 
 V podtíme štyroch až piatich ľudí som pracoval na súbore nástrojov, ktorý tento výber robil:
 

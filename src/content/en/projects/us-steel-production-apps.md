@@ -11,7 +11,7 @@ tags: [Python, PyTorch, Linear programming, Django, Redis]
 
 My title was data scientist, but our team of about twelve worked like a full-stack product team: data scientists also built and ran production software, and I often did more development than modeling.
 
-Roughly a fifth of every heat of steel is scrap. The plant used dozens of scrap types with different levels of trace elements such as sulphur, tin and chromium, and with different prices and availability, while each steel grade sets upper limits on those elements. Choosing the scrap mix means balancing cost against the risk of missing the grade.
+Roughly a fifth of every heat of steel is scrap. The plant used dozens of scrap types with different levels of trace elements such as sulphur, tin and chromium, and with different prices and availability, while each steel grade sets upper limits on those elements. Scrap ranged from clean high-quality steel, sometimes alloyed with tin or chromium on purpose, to scrapyard scrap pressed together with wiring and other parts. A heat over its grade's limits costs time and money: extra treatment for sulphur, or for other elements reclassifying the steel, which means a new charge and rescheduling, or diluting it over the next heats. Choosing the scrap mix means balancing cost against the risk of missing the grade.
 
 In a sub-team of four to five people, I worked on a toolkit that made this choice:
 
